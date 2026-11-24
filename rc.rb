@@ -5,13 +5,13 @@
 class Rc < Formula
   desc "RevenueCat command line interface"
   homepage "https://www.revenuecat.com"
-  version "0.1.8"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/RevenueCat/cli/releases/download/v0.1.8/rc_0.1.8_darwin_amd64.tar.gz"
-      sha256 "29f3dc5724d65cf26f3929c97579e3bf0824652f5aed573cfdfb41ebf28b7253"
+      url "https://github.com/RevenueCat/cli/releases/download/v1.0.0/rc_1.0.0_darwin_amd64.tar.gz"
+      sha256 "46013945c4ee4313594c4599683f8287510706a268e7b4d18771895f70946923"
 
       define_method(:install) do
         bin.install "rc"
@@ -19,8 +19,8 @@ class Rc < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/RevenueCat/cli/releases/download/v0.1.8/rc_0.1.8_darwin_arm64.tar.gz"
-      sha256 "9a6097c963e0f3c2d7085b015fd80221ebedd04fc4e713fe6d7862ae41195a43"
+      url "https://github.com/RevenueCat/cli/releases/download/v1.0.0/rc_1.0.0_darwin_arm64.tar.gz"
+      sha256 "a48bbd257984fc403f0d803da677c8eb9dd0c5469115b164d143830623819386"
 
       define_method(:install) do
         bin.install "rc"
@@ -31,16 +31,16 @@ class Rc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RevenueCat/cli/releases/download/v0.1.8/rc_0.1.8_linux_amd64.tar.gz"
-      sha256 "6640b31a4bc5a239dda11e05c264cb2d36b601ab0772e3aca5fd2893ab825a59"
+      url "https://github.com/RevenueCat/cli/releases/download/v1.0.0/rc_1.0.0_linux_amd64.tar.gz"
+      sha256 "2b1194e8a40d34603132d535457bcfb1944d94e1340cbd91724954bfe6a7b6bf"
       define_method(:install) do
         bin.install "rc"
         bin.install_symlink "rc" => "revenuecat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RevenueCat/cli/releases/download/v0.1.8/rc_0.1.8_linux_arm64.tar.gz"
-      sha256 "353ff2bd5ee7c4cf0670435222e0911ee739c4b8fbc124ad5d21e6bf696b3a6a"
+      url "https://github.com/RevenueCat/cli/releases/download/v1.0.0/rc_1.0.0_linux_arm64.tar.gz"
+      sha256 "eec0ca6117e0b6b091bef0559323d17951af1ad384ff599056e5414d85794743"
       define_method(:install) do
         bin.install "rc"
         bin.install_symlink "rc" => "revenuecat"
